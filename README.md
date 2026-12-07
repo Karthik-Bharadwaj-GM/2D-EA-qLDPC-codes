@@ -1,3 +1,13 @@
+# Overview
+
+This repository contains the MatLab programs to simulate the results in the paper "Two-dimensional Entanglement-assisted Quantum  Low-density Parity-check Codes" authored by Pavan Kumar, Karthik Bharadwaj, and Shayan Srinivasa Garani, submitted to PRA.
+
+# Affiliations
+
+Dr. Pavan Kumar, Institute Post-doctoral Fellow, DESE, IISc
+Karthik Bharadwaj, PhD student, DESE, IISc
+Prof. Shayan Srinivasa Garani, DESE, IISc
+
 # MATLAB simulations of QC and SC quantum LDPC codes
 
 MATLAB programs used for the performance evaluation of quasi-cyclic (QC) and spatially coupled (SC)
