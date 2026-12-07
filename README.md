@@ -8,7 +8,7 @@ Dr. Pavan Kumar, Institute Post-doctoral Fellow, DESE, IISc
 
 Karthik Bharadwaj, PhD student, DESE, IISc
 
-Prof. Shayan Srinivasa Garani, DESE, IISc
+Prof. Shayan Srinivasa Garani, Professor, DESE, IISc
 
 # MATLAB simulations of QC and SC quantum LDPC codes
 
