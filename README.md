@@ -5,7 +5,9 @@ This repository contains the MatLab programs to simulate the results in the pape
 # Affiliations
 
 Dr. Pavan Kumar, Institute Post-doctoral Fellow, DESE, IISc
+
 Karthik Bharadwaj, PhD student, DESE, IISc
+
 Prof. Shayan Srinivasa Garani, DESE, IISc
 
 # MATLAB simulations of QC and SC quantum LDPC codes
